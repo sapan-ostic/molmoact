@@ -1,0 +1,29 @@
+Episode: tfrecord00000_episode000
+Instruction: put small spoon from basket to tray
+Number of steps: 20
+
+Mean Position Error: 0.0117
+Mean Rotation Error: 0.0655
+Mean Total Error: 0.1159
+
+Per-step errors:
+  Step 1: pos=0.0149, rot=0.0202, total=0.0254
+  Step 2: pos=0.0136, rot=0.1312, total=0.1319
+  Step 3: pos=0.0130, rot=0.0664, total=0.0678
+  Step 4: pos=0.0173, rot=0.0511, total=0.0541
+  Step 5: pos=0.0098, rot=0.0716, total=0.0724
+  Step 6: pos=0.0056, rot=0.0172, total=0.0186
+  Step 7: pos=0.0040, rot=0.0289, total=0.0294
+  Step 8: pos=0.0062, rot=0.0370, total=1.0007
+  Step 9: pos=0.0059, rot=0.0200, total=0.0209
+  Step 10: pos=0.0051, rot=0.0136, total=0.0145
+  Step 11: pos=0.0090, rot=0.0555, total=0.0562
+  Step 12: pos=0.0205, rot=0.0119, total=0.0237
+  Step 13: pos=0.0179, rot=0.1141, total=0.1155
+  Step 14: pos=0.0006, rot=0.1061, total=0.1061
+  Step 15: pos=0.0107, rot=0.1168, total=0.1173
+  Step 16: pos=0.0137, rot=0.0866, total=0.0876
+  Step 17: pos=0.0235, rot=0.1305, total=0.1326
+  Step 18: pos=0.0107, rot=0.1342, total=0.1346
+  Step 19: pos=0.0097, rot=0.0772, total=0.0778
+  Step 20: pos=0.0222, rot=0.0201, total=0.0300
